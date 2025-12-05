@@ -1,0 +1,17 @@
+.btn-main {
+  display: inline-block;
+  padding: 14px 32px;
+  background: #FFD54A;
+  color: #000000;
+  border-radius: 999px;
+  font-weight: 600;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition: 0.25s ease-in-out;
+  box-shadow: 0 12px 26px rgba(0, 0, 0, 0.4);
+}
+
+.btn-main:hover {
+  background: #ffcb1d;
+  transform: translateY(-4px);
+}

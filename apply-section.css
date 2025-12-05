@@ -1,0 +1,24 @@
+.apply-section {
+  background: #000000;
+  padding: 70px 0;
+  color: #ffffff;
+  text-align: center;
+}
+
+.apply-section h2 {
+  color: #FFD54A;
+  margin-bottom: 16px;
+}
+
+.apply-section p {
+  max-width: 600px;
+  margin: 0 auto 30px;
+}
+
+.typeform-wrapper {
+  max-width: 780px;
+  margin: 0 auto;
+  border-radius: 16px;
+  border: 2px solid #FFD54A;
+  padding: 20px;
+}

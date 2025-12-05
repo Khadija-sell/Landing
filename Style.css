@@ -1,0 +1,23 @@
+@import "components/banner.css";
+@import "components/button.css";
+@import "components/card.css";
+@import "components/container.css";
+@import "components/apply-section.css";
+
+/* Styles globaux */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #ffffff;
+  color: #000000;
+}
+
+h1, h2, h3 {
+  margin: 0;
+}
